@@ -2,7 +2,7 @@
     "name": "radek-bruha/coding-standard",
     "description": "Coding Standard Enforcement Tools",
     "license": "unlicense",
-    "type": "library",
+    "type": "phpcodesniffer-standard",
     "autoload": {
         "psr-4": {
             "Bruha\\CodingStandard\\": "src"
