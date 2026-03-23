@@ -9,7 +9,7 @@
 composer require radek-bruha/coding-standard
 ```
 
-**[**PHPCodeSniffer**](https://github.com/squizlabs/PHP_CodeSniffer) Analyzer Usage**
+**[**PHPCodeSniffer**](https://github.com/PHPCSStandards/PHP_CodeSniffer) Analyzer Usage**
 
 ```
 vendor/bin/phpcs bin src tests -pvvv --extensions=php --standard=ruleset.xml | vendor/bin/phpcs-analyzer
@@ -40,7 +40,7 @@ vendor/bin/paratest tests -p 8 --runner WrapperRunner --log-junit=/tmp/log.xml &
 001.000s (006.666%): TestClass::testMethod
 ```
 
-**[**PHPCodeSniffer**](https://github.com/squizlabs/PHP_CodeSniffer) & [**PHPStan**](https://github.com/phpstan/phpstan) & [**PHPUnit**](https://github.com/sebastianbergmann/phpunit) & [**PHPParaTest**](https://github.com/paratestphp/paratest) & [**PHPInfection**](https://github.com/infection/infection) Clean Unified Output Usage**
+**[**PHPCodeSniffer**](https://github.com/PHPCSStandards/PHP_CodeSniffer) & [**PHPStan**](https://github.com/phpstan/phpstan) & [**PHPUnit**](https://github.com/sebastianbergmann/phpunit) & [**PHPParaTest**](https://github.com/paratestphp/paratest) & [**PHPInfection**](https://github.com/infection/infection) Clean Unified Output Usage**
 
 ```
 ==================================================
